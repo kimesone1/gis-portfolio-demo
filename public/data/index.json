@@ -1,0 +1,18 @@
+{
+  "layers": [
+    {
+      "id": "daejeon-seogu-medical",
+      "title": "대전 서구 의료기관",
+      "file": "daejeon-seogu-medical.geojson",
+      "color": "#2563eb",
+      "visible": true
+    },
+    {
+      "id": "daejeon-seogu-air",
+      "title": "대전 서구 대기오염물질 배출시설",
+      "file": "daejeon-seogu-air.geojson",
+      "color": "#dc2626",
+      "visible": true
+    }
+  ]
+}

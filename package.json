@@ -1,0 +1,24 @@
+{
+  "name": "gis-portfolio-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Next.js + OpenLayers 공공데이터 지도 데모 (레이어 토글, 좌표 변환, 다각형 영역 검색)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "csv2geojson": "node scripts/csv2geojson.mjs",
+    "data": "node scripts/csv2geojson.mjs data/raw/daejeon_seogu_map_20241231.csv --lat 위도 --lon 경도 --name 업소명 --filter 구분=의료기관 --add 출처=공공데이터포털 --out public/data/daejeon-seogu-medical.geojson && node scripts/csv2geojson.mjs data/raw/daejeon_seogu_map_20241231.csv --lat 위도 --lon 경도 --name 업소명 --filter 구분=대기오염물질배출시설 --add 출처=공공데이터포털 --out public/data/daejeon-seogu-air.geojson"
+  },
+  "dependencies": {
+    "@turf/boolean-point-in-polygon": "7.5.1",
+    "next": "16.5.0",
+    "ol": "10.11.0",
+    "proj4": "2.23.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
