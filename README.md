@@ -172,3 +172,5 @@ gis-portfolio-demo/
 1. **레이어를 코드가 아니라 `index.json`으로 등록**: 데이터가 늘어도 CSV 변환 → JSON 한 줄 추가로 끝나게 해서, 화면 코드와 데이터 작업을 분리했습니다.
 2. **좌표계 정의를 한 파일(`crs-defs.mjs`)에서 앱과 스크립트가 같이 사용**: 변환할 때와 화면에 표시할 때 정의가 달라 생기는 위치 오차를 막기 위해서입니다.
 3. **OpenLayers 객체는 `useRef`, 화면에 그릴 값만 `useState`**: 지도 인스턴스를 React 렌더링 주기와 분리해 리렌더링 때 지도가 다시 만들어지지 않게 했습니다.
+
+**실행해 보기:** https://gis-portfolio-demo.vercel.app
